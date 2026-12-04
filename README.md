@@ -32,7 +32,7 @@ Resulting performance: ΔR = 1 m, R<sub>max</sub> = 120 m, v<sub>max</sub> = ±4
 
 The transmitted chirp is $\cos\big(2\pi(f_c t + \tfrac{S}{2}t^2)\big)$. The echo from a target at range $R$ is the same chirp delayed by $\tau = 2R/c$. Mixing the two and low-pass filtering leaves only the difference term, the **IF (beat) signal**:
 
-$$x(t) = a\cos\big(2\pi S\tau\, t + 2\pi f_c\tau - \pi S\tau^2\big), \qquad f_b = S\tau = \frac{2SR}{c}$$
+$$x(t) = a\cos\big(2\pi S\tau t + 2\pi f_c\tau - \pi S\tau^2\big), \qquad f_b = S\tau = \frac{2SR}{c}$$
 
 Range is therefore converted into a frequency: **every metre adds 50 kHz**, which is exactly one FFT bin. The simulation generates this IF signal directly at f<sub>s</sub> = 12 MHz. Sampling the 77 GHz carrier itself would need more than 150 GS/s and would not change what the ADC of a real radar sees. Target motion is included through R(t) = R<sub>0</sub> + vt, which produces the chirp-to-chirp phase rotation used for velocity estimation.
 
