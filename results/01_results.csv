@@ -1,0 +1,5 @@
+Case,True_m,Est_m,Error_m
+"on bin",50,50,7.105427357601e-15
+"between bins",50.5,50,-0.499999999999993
+"between bins, zero padded",50.5,50.5078125,0.00781250000000711
+"beyond Rmax",130,110,-20
